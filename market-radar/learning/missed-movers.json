@@ -6,129 +6,6 @@
       "first_material_move_at": null,
       "first_observation": {
         "bar_time_utc": "2026-11-10T11:50:00+00:00",
-        "captured_utc": "2026-11-10T11:50:41.701362+00:00",
-        "change_15m_pct": null,
-        "change_30m_pct": null,
-        "change_5m_pct": -0.038,
-        "change_pct": -1.319,
-        "holds_vwap": null,
-        "market_session": "PRE",
-        "price": 103.97,
-        "qualified": false,
-        "same_time_volume_ratio": null
-      },
-      "first_qualified_at": null,
-      "key": "BABA:2026-11-10",
-      "max_move_from_first_pct": 0.0,
-      "max_rebound_from_low_pct": 0.0,
-      "min_observed_price": 103.97,
-      "missed": false,
-      "observations": [
-        {
-          "bar_time_utc": "2026-11-10T11:50:00+00:00",
-          "captured_utc": "2026-11-10T11:50:41.701362+00:00",
-          "change_15m_pct": null,
-          "change_30m_pct": null,
-          "change_5m_pct": -0.038,
-          "change_pct": -1.319,
-          "holds_vwap": null,
-          "market_session": "PRE",
-          "price": 103.97,
-          "qualified": false,
-          "same_time_volume_ratio": null
-        }
-      ],
-      "outcome_known": false,
-      "ticker": "BABA"
-    },
-    {
-      "caught_early": false,
-      "date": "2026-11-10",
-      "first_material_move_at": null,
-      "first_observation": {
-        "bar_time_utc": "2026-11-10T11:50:00+00:00",
-        "captured_utc": "2026-11-10T11:50:41.902140+00:00",
-        "change_15m_pct": 0.443,
-        "change_30m_pct": 0.161,
-        "change_5m_pct": 0.459,
-        "change_pct": -0.684,
-        "holds_vwap": null,
-        "market_session": "PRE",
-        "price": 124.8,
-        "qualified": false,
-        "same_time_volume_ratio": null
-      },
-      "first_qualified_at": null,
-      "key": "MSTR:2026-11-10",
-      "max_move_from_first_pct": 0.0,
-      "max_rebound_from_low_pct": 0.0,
-      "min_observed_price": 124.8,
-      "missed": false,
-      "observations": [
-        {
-          "bar_time_utc": "2026-11-10T11:50:00+00:00",
-          "captured_utc": "2026-11-10T11:50:41.902140+00:00",
-          "change_15m_pct": 0.443,
-          "change_30m_pct": 0.161,
-          "change_5m_pct": 0.459,
-          "change_pct": -0.684,
-          "holds_vwap": null,
-          "market_session": "PRE",
-          "price": 124.8,
-          "qualified": false,
-          "same_time_volume_ratio": null
-        }
-      ],
-      "outcome_known": false,
-      "ticker": "MSTR"
-    },
-    {
-      "caught_early": false,
-      "date": "2026-11-10",
-      "first_material_move_at": null,
-      "first_observation": {
-        "bar_time_utc": "2026-11-10T11:50:00+00:00",
-        "captured_utc": "2026-11-10T11:50:44.137938+00:00",
-        "change_15m_pct": 2.77,
-        "change_30m_pct": -5.0,
-        "change_5m_pct": 1.446,
-        "change_pct": -3.788,
-        "holds_vwap": null,
-        "market_session": "PRE",
-        "price": 75.05,
-        "qualified": false,
-        "same_time_volume_ratio": null
-      },
-      "first_qualified_at": null,
-      "key": "SE:2026-11-10",
-      "max_move_from_first_pct": 0.0,
-      "max_rebound_from_low_pct": 0.0,
-      "min_observed_price": 75.05,
-      "missed": false,
-      "observations": [
-        {
-          "bar_time_utc": "2026-11-10T11:50:00+00:00",
-          "captured_utc": "2026-11-10T11:50:44.137938+00:00",
-          "change_15m_pct": 2.77,
-          "change_30m_pct": -5.0,
-          "change_5m_pct": 1.446,
-          "change_pct": -3.788,
-          "holds_vwap": null,
-          "market_session": "PRE",
-          "price": 75.05,
-          "qualified": false,
-          "same_time_volume_ratio": null
-        }
-      ],
-      "outcome_known": false,
-      "ticker": "SE"
-    },
-    {
-      "caught_early": false,
-      "date": "2026-11-10",
-      "first_material_move_at": null,
-      "first_observation": {
-        "bar_time_utc": "2026-11-10T11:50:00+00:00",
         "captured_utc": "2026-11-10T11:50:44.378397+00:00",
         "change_15m_pct": -0.302,
         "change_30m_pct": -0.183,
@@ -21097,6 +20974,129 @@
       ],
       "outcome_known": false,
       "ticker": "CVNA"
+    },
+    {
+      "caught_early": false,
+      "date": "2026-11-30",
+      "first_material_move_at": null,
+      "first_observation": {
+        "bar_time_utc": "2026-11-30T09:08:25+00:00",
+        "captured_utc": "2026-11-30T09:08:53.955182+00:00",
+        "change_15m_pct": null,
+        "change_30m_pct": null,
+        "change_5m_pct": 0.0,
+        "change_pct": 4.878,
+        "holds_vwap": null,
+        "market_session": "PRE",
+        "price": 215.0,
+        "qualified": false,
+        "same_time_volume_ratio": null
+      },
+      "first_qualified_at": null,
+      "key": "ALAB:2026-11-30",
+      "max_move_from_first_pct": 0.0,
+      "max_rebound_from_low_pct": 0.0,
+      "min_observed_price": 215.0,
+      "missed": false,
+      "observations": [
+        {
+          "bar_time_utc": "2026-11-30T09:08:25+00:00",
+          "captured_utc": "2026-11-30T09:08:53.955182+00:00",
+          "change_15m_pct": null,
+          "change_30m_pct": null,
+          "change_5m_pct": 0.0,
+          "change_pct": 4.878,
+          "holds_vwap": null,
+          "market_session": "PRE",
+          "price": 215.0,
+          "qualified": false,
+          "same_time_volume_ratio": null
+        }
+      ],
+      "outcome_known": false,
+      "ticker": "ALAB"
+    },
+    {
+      "caught_early": false,
+      "date": "2026-11-30",
+      "first_material_move_at": null,
+      "first_observation": {
+        "bar_time_utc": "2026-11-30T09:08:24+00:00",
+        "captured_utc": "2026-11-30T09:08:55.012995+00:00",
+        "change_15m_pct": null,
+        "change_30m_pct": null,
+        "change_5m_pct": 0.566,
+        "change_pct": 5.75,
+        "holds_vwap": null,
+        "market_session": "PRE",
+        "price": 533.0,
+        "qualified": false,
+        "same_time_volume_ratio": null
+      },
+      "first_qualified_at": null,
+      "key": "STX:2026-11-30",
+      "max_move_from_first_pct": 0.0,
+      "max_rebound_from_low_pct": 0.0,
+      "min_observed_price": 533.0,
+      "missed": false,
+      "observations": [
+        {
+          "bar_time_utc": "2026-11-30T09:08:24+00:00",
+          "captured_utc": "2026-11-30T09:08:55.012995+00:00",
+          "change_15m_pct": null,
+          "change_30m_pct": null,
+          "change_5m_pct": 0.566,
+          "change_pct": 5.75,
+          "holds_vwap": null,
+          "market_session": "PRE",
+          "price": 533.0,
+          "qualified": false,
+          "same_time_volume_ratio": null
+        }
+      ],
+      "outcome_known": false,
+      "ticker": "STX"
+    },
+    {
+      "caught_early": false,
+      "date": "2026-11-30",
+      "first_material_move_at": null,
+      "first_observation": {
+        "bar_time_utc": "2026-11-30T09:08:19+00:00",
+        "captured_utc": "2026-11-30T09:08:55.826147+00:00",
+        "change_15m_pct": null,
+        "change_30m_pct": null,
+        "change_5m_pct": -0.165,
+        "change_pct": 1.233,
+        "holds_vwap": null,
+        "market_session": "PRE",
+        "price": 12.2897,
+        "qualified": false,
+        "same_time_volume_ratio": null
+      },
+      "first_qualified_at": null,
+      "key": "HL:2026-11-30",
+      "max_move_from_first_pct": 0.0,
+      "max_rebound_from_low_pct": 0.0,
+      "min_observed_price": 12.2897,
+      "missed": false,
+      "observations": [
+        {
+          "bar_time_utc": "2026-11-30T09:08:19+00:00",
+          "captured_utc": "2026-11-30T09:08:55.826147+00:00",
+          "change_15m_pct": null,
+          "change_30m_pct": null,
+          "change_5m_pct": -0.165,
+          "change_pct": 1.233,
+          "holds_vwap": null,
+          "market_session": "PRE",
+          "price": 12.2897,
+          "qualified": false,
+          "same_time_volume_ratio": null
+        }
+      ],
+      "outcome_known": false,
+      "ticker": "HL"
     }
   ],
   "metrics": {
@@ -21109,5 +21109,5 @@
     "warning": "Only captured qualified signals strictly before the first observed 5% move and within 90 minutes of first capture count. Legacy cases without first_material_move_at are excluded."
   },
   "schema_version": 3,
-  "updated_utc": "2026-11-30T00:52:01.993003+00:00"
+  "updated_utc": "2026-11-30T09:08:57.875565+00:00"
 }
