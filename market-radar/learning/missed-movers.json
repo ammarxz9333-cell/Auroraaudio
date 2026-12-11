@@ -6,88 +6,6 @@
       "first_material_move_at": null,
       "first_observation": {
         "bar_time_utc": "2026-11-12T16:45:00+00:00",
-        "captured_utc": "2026-11-12T16:45:26.547555+00:00",
-        "change_15m_pct": -1.217,
-        "change_30m_pct": -2.104,
-        "change_5m_pct": -0.048,
-        "change_pct": 7.26,
-        "holds_vwap": true,
-        "market_session": "REGULAR",
-        "price": 260.6,
-        "qualified": false,
-        "same_time_volume_ratio": 1.74
-      },
-      "first_qualified_at": null,
-      "key": "CLS:2026-11-12",
-      "max_move_from_first_pct": 0.0,
-      "max_rebound_from_low_pct": 0.0,
-      "min_observed_price": 260.6,
-      "missed": false,
-      "observations": [
-        {
-          "bar_time_utc": "2026-11-12T16:45:00+00:00",
-          "captured_utc": "2026-11-12T16:45:26.547555+00:00",
-          "change_15m_pct": -1.217,
-          "change_30m_pct": -2.104,
-          "change_5m_pct": -0.048,
-          "change_pct": 7.26,
-          "holds_vwap": true,
-          "market_session": "REGULAR",
-          "price": 260.6,
-          "qualified": false,
-          "same_time_volume_ratio": 1.74
-        }
-      ],
-      "outcome_known": false,
-      "ticker": "CLS"
-    },
-    {
-      "caught_early": false,
-      "date": "2026-11-12",
-      "first_material_move_at": null,
-      "first_observation": {
-        "bar_time_utc": "2026-11-12T16:45:00+00:00",
-        "captured_utc": "2026-11-12T16:45:26.776247+00:00",
-        "change_15m_pct": -1.019,
-        "change_30m_pct": -0.311,
-        "change_5m_pct": -0.27,
-        "change_pct": 5.53,
-        "holds_vwap": true,
-        "market_session": "REGULAR",
-        "price": 364.5525,
-        "qualified": false,
-        "same_time_volume_ratio": 1.86
-      },
-      "first_qualified_at": null,
-      "key": "AVGO:2026-11-12",
-      "max_move_from_first_pct": 0.0,
-      "max_rebound_from_low_pct": 0.0,
-      "min_observed_price": 364.5525,
-      "missed": false,
-      "observations": [
-        {
-          "bar_time_utc": "2026-11-12T16:45:00+00:00",
-          "captured_utc": "2026-11-12T16:45:26.776247+00:00",
-          "change_15m_pct": -1.019,
-          "change_30m_pct": -0.311,
-          "change_5m_pct": -0.27,
-          "change_pct": 5.53,
-          "holds_vwap": true,
-          "market_session": "REGULAR",
-          "price": 364.5525,
-          "qualified": false,
-          "same_time_volume_ratio": 1.86
-        }
-      ],
-      "outcome_known": false,
-      "ticker": "AVGO"
-    },
-    {
-      "caught_early": false,
-      "date": "2026-11-12",
-      "first_material_move_at": null,
-      "first_observation": {
-        "bar_time_utc": "2026-11-12T16:45:00+00:00",
         "captured_utc": "2026-11-12T16:45:26.984041+00:00",
         "change_15m_pct": -1.063,
         "change_30m_pct": -0.744,
@@ -21058,6 +20976,88 @@
       ],
       "outcome_known": false,
       "ticker": "TENB"
+    },
+    {
+      "caught_early": false,
+      "date": "2026-12-11",
+      "first_material_move_at": null,
+      "first_observation": {
+        "bar_time_utc": "2026-12-11T00:55:28+00:00",
+        "captured_utc": "2026-12-11T00:57:10.336925+00:00",
+        "change_15m_pct": 0.457,
+        "change_30m_pct": 0.577,
+        "change_5m_pct": 0.065,
+        "change_pct": -9.783,
+        "holds_vwap": false,
+        "market_session": "AFTER/CLOSED",
+        "price": 15.4,
+        "qualified": false,
+        "same_time_volume_ratio": 2.05
+      },
+      "first_qualified_at": null,
+      "key": "FIG:2026-12-11",
+      "max_move_from_first_pct": 0.0,
+      "max_rebound_from_low_pct": 0.0,
+      "min_observed_price": 15.4,
+      "missed": false,
+      "observations": [
+        {
+          "bar_time_utc": "2026-12-11T00:55:28+00:00",
+          "captured_utc": "2026-12-11T00:57:10.336925+00:00",
+          "change_15m_pct": 0.457,
+          "change_30m_pct": 0.577,
+          "change_5m_pct": 0.065,
+          "change_pct": -9.783,
+          "holds_vwap": false,
+          "market_session": "AFTER/CLOSED",
+          "price": 15.4,
+          "qualified": false,
+          "same_time_volume_ratio": 2.05
+        }
+      ],
+      "outcome_known": false,
+      "ticker": "FIG"
+    },
+    {
+      "caught_early": false,
+      "date": "2026-12-11",
+      "first_material_move_at": null,
+      "first_observation": {
+        "bar_time_utc": "2026-12-11T00:55:12+00:00",
+        "captured_utc": "2026-12-11T00:57:11.021238+00:00",
+        "change_15m_pct": null,
+        "change_30m_pct": null,
+        "change_5m_pct": 0.0,
+        "change_pct": -5.446,
+        "holds_vwap": false,
+        "market_session": "AFTER/CLOSED",
+        "price": 23.3501,
+        "qualified": false,
+        "same_time_volume_ratio": 1.4
+      },
+      "first_qualified_at": null,
+      "key": "FIS:2026-12-11",
+      "max_move_from_first_pct": 0.0,
+      "max_rebound_from_low_pct": 0.0,
+      "min_observed_price": 23.3501,
+      "missed": false,
+      "observations": [
+        {
+          "bar_time_utc": "2026-12-11T00:55:12+00:00",
+          "captured_utc": "2026-12-11T00:57:11.021238+00:00",
+          "change_15m_pct": null,
+          "change_30m_pct": null,
+          "change_5m_pct": 0.0,
+          "change_pct": -5.446,
+          "holds_vwap": false,
+          "market_session": "AFTER/CLOSED",
+          "price": 23.3501,
+          "qualified": false,
+          "same_time_volume_ratio": 1.4
+        }
+      ],
+      "outcome_known": false,
+      "ticker": "FIS"
     }
   ],
   "metrics": {
@@ -21070,5 +21070,5 @@
     "warning": "Only captured qualified signals strictly before the first observed 5% move and within 90 minutes of first capture count. Legacy cases without first_material_move_at are excluded."
   },
   "schema_version": 3,
-  "updated_utc": "2026-12-10T07:54:41.412762+00:00"
+  "updated_utc": "2026-12-11T00:57:14.743406+00:00"
 }
