@@ -20933,5 +20933,5 @@
     "warning": "Only captured qualified signals strictly before the first observed 5% move and within 90 minutes of first capture count. Legacy cases without first_material_move_at are excluded."
   },
   "schema_version": 3,
-  "updated_utc": "2026-12-24T06:46:33.801882+00:00"
+  "updated_utc": "2026-12-24T14:27:31.584073+00:00"
 }
