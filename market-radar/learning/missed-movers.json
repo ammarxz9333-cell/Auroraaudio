@@ -20779,7 +20779,7 @@
       "key": "NLST:2026-12-29",
       "max_move_from_first_pct": 0.0,
       "max_rebound_from_low_pct": 0.0,
-      "min_observed_price": 6.4808,
+      "min_observed_price": 6.43,
       "missed": false,
       "observations": [
         {
@@ -20794,6 +20794,19 @@
           "price": 6.4808,
           "qualified": false,
           "same_time_volume_ratio": 5.44
+        },
+        {
+          "bar_time_utc": "2026-12-29T22:28:39+00:00",
+          "captured_utc": "2026-12-29T22:29:27.682548+00:00",
+          "change_15m_pct": null,
+          "change_30m_pct": null,
+          "change_5m_pct": null,
+          "change_pct": 3.045,
+          "holds_vwap": false,
+          "market_session": "AFTER/CLOSED",
+          "price": 6.43,
+          "qualified": false,
+          "same_time_volume_ratio": 5.6
         }
       ],
       "outcome_known": false,
@@ -20933,5 +20946,5 @@
     "warning": "Only captured qualified signals strictly before the first observed 5% move and within 90 minutes of first capture count. Legacy cases without first_material_move_at are excluded."
   },
   "schema_version": 3,
-  "updated_utc": "2026-12-29T16:50:23.340486+00:00"
+  "updated_utc": "2026-12-29T22:29:30.302447+00:00"
 }
