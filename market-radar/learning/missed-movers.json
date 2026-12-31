@@ -6,88 +6,6 @@
       "first_material_move_at": null,
       "first_observation": {
         "bar_time_utc": "2026-12-07T09:20:00+00:00",
-        "captured_utc": "2026-12-07T09:20:56.115670+00:00",
-        "change_15m_pct": 0.917,
-        "change_30m_pct": null,
-        "change_5m_pct": 0.456,
-        "change_pct": -1.264,
-        "holds_vwap": null,
-        "market_session": "PRE",
-        "price": 24.22,
-        "qualified": false,
-        "same_time_volume_ratio": null
-      },
-      "first_qualified_at": null,
-      "key": "SMCI:2026-12-07",
-      "max_move_from_first_pct": 0.0,
-      "max_rebound_from_low_pct": 0.0,
-      "min_observed_price": 24.22,
-      "missed": false,
-      "observations": [
-        {
-          "bar_time_utc": "2026-12-07T09:20:00+00:00",
-          "captured_utc": "2026-12-07T09:20:56.115670+00:00",
-          "change_15m_pct": 0.917,
-          "change_30m_pct": null,
-          "change_5m_pct": 0.456,
-          "change_pct": -1.264,
-          "holds_vwap": null,
-          "market_session": "PRE",
-          "price": 24.22,
-          "qualified": false,
-          "same_time_volume_ratio": null
-        }
-      ],
-      "outcome_known": false,
-      "ticker": "SMCI"
-    },
-    {
-      "caught_early": false,
-      "date": "2026-12-07",
-      "first_material_move_at": null,
-      "first_observation": {
-        "bar_time_utc": "2026-12-07T09:20:00+00:00",
-        "captured_utc": "2026-12-07T09:20:56.274091+00:00",
-        "change_15m_pct": null,
-        "change_30m_pct": null,
-        "change_5m_pct": 0.376,
-        "change_pct": 0.43,
-        "holds_vwap": null,
-        "market_session": "PRE",
-        "price": 18.7,
-        "qualified": false,
-        "same_time_volume_ratio": null
-      },
-      "first_qualified_at": null,
-      "key": "RIOT:2026-12-07",
-      "max_move_from_first_pct": 0.0,
-      "max_rebound_from_low_pct": 0.0,
-      "min_observed_price": 18.7,
-      "missed": false,
-      "observations": [
-        {
-          "bar_time_utc": "2026-12-07T09:20:00+00:00",
-          "captured_utc": "2026-12-07T09:20:56.274091+00:00",
-          "change_15m_pct": null,
-          "change_30m_pct": null,
-          "change_5m_pct": 0.376,
-          "change_pct": 0.43,
-          "holds_vwap": null,
-          "market_session": "PRE",
-          "price": 18.7,
-          "qualified": false,
-          "same_time_volume_ratio": null
-        }
-      ],
-      "outcome_known": false,
-      "ticker": "RIOT"
-    },
-    {
-      "caught_early": false,
-      "date": "2026-12-07",
-      "first_material_move_at": null,
-      "first_observation": {
-        "bar_time_utc": "2026-12-07T09:20:00+00:00",
         "captured_utc": "2026-12-07T09:20:56.448297+00:00",
         "change_15m_pct": 0.356,
         "change_30m_pct": null,
@@ -20934,6 +20852,88 @@
       ],
       "outcome_known": false,
       "ticker": "ACHR"
+    },
+    {
+      "caught_early": false,
+      "date": "2026-12-31",
+      "first_material_move_at": null,
+      "first_observation": {
+        "bar_time_utc": "2026-12-31T11:27:49+00:00",
+        "captured_utc": "2026-12-31T11:29:31.828037+00:00",
+        "change_15m_pct": -0.165,
+        "change_30m_pct": -0.326,
+        "change_5m_pct": 0.083,
+        "change_pct": -1.942,
+        "holds_vwap": null,
+        "market_session": "PRE",
+        "price": 12.12,
+        "qualified": false,
+        "same_time_volume_ratio": null
+      },
+      "first_qualified_at": null,
+      "key": "AAL:2026-12-31",
+      "max_move_from_first_pct": 0.0,
+      "max_rebound_from_low_pct": 0.0,
+      "min_observed_price": 12.12,
+      "missed": false,
+      "observations": [
+        {
+          "bar_time_utc": "2026-12-31T11:27:49+00:00",
+          "captured_utc": "2026-12-31T11:29:31.828037+00:00",
+          "change_15m_pct": -0.165,
+          "change_30m_pct": -0.326,
+          "change_5m_pct": 0.083,
+          "change_pct": -1.942,
+          "holds_vwap": null,
+          "market_session": "PRE",
+          "price": 12.12,
+          "qualified": false,
+          "same_time_volume_ratio": null
+        }
+      ],
+      "outcome_known": false,
+      "ticker": "AAL"
+    },
+    {
+      "caught_early": false,
+      "date": "2026-12-31",
+      "first_material_move_at": null,
+      "first_observation": {
+        "bar_time_utc": "2026-12-31T11:29:18+00:00",
+        "captured_utc": "2026-12-31T11:29:33.041232+00:00",
+        "change_15m_pct": null,
+        "change_30m_pct": null,
+        "change_5m_pct": 0.419,
+        "change_pct": 2.922,
+        "holds_vwap": null,
+        "market_session": "PRE",
+        "price": 261.4217,
+        "qualified": false,
+        "same_time_volume_ratio": null
+      },
+      "first_qualified_at": null,
+      "key": "OKTA:2026-12-31",
+      "max_move_from_first_pct": 0.0,
+      "max_rebound_from_low_pct": 0.0,
+      "min_observed_price": 261.4217,
+      "missed": false,
+      "observations": [
+        {
+          "bar_time_utc": "2026-12-31T11:29:18+00:00",
+          "captured_utc": "2026-12-31T11:29:33.041232+00:00",
+          "change_15m_pct": null,
+          "change_30m_pct": null,
+          "change_5m_pct": 0.419,
+          "change_pct": 2.922,
+          "holds_vwap": null,
+          "market_session": "PRE",
+          "price": 261.4217,
+          "qualified": false,
+          "same_time_volume_ratio": null
+        }
+      ],
+      "outcome_known": false,
+      "ticker": "OKTA"
     }
   ],
   "metrics": {
@@ -20946,5 +20946,5 @@
     "warning": "Only captured qualified signals strictly before the first observed 5% move and within 90 minutes of first capture count. Legacy cases without first_material_move_at are excluded."
   },
   "schema_version": 3,
-  "updated_utc": "2026-12-31T03:31:41.843317+00:00"
+  "updated_utc": "2026-12-31T11:29:35.019132+00:00"
 }
